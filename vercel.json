@@ -1,0 +1,8 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "functions": {
+    "server.mjs": {
+      "includeFiles": "{index.html,background.js,bliss.webp,chat.js,model.glb,style.css,tv.js}"
+    }
+  }
+}
