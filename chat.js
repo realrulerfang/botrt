@@ -1,6 +1,6 @@
 // Project ID с https://dashboard.reown.com (бесплатно) включает WalletConnect по QR
 const WC_PROJECT_ID='';
-const API='https://calm-surf-7b24.realrulerfang.workers.dev'; // адрес воркера, без / в конце
+const API='';
 const Q=API+'/quadra';
 const history=[];
 const $=id=>document.getElementById(id);
