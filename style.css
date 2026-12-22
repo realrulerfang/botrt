@@ -35,3 +35,6 @@ body::before{content:"";position:fixed;inset:0;z-index:1;pointer-events:none;bac
 .win header #wallet{width:auto;margin-left:auto;margin-right:8px;padding:0 10px;background:#0a62d8}
 .body button{margin:4px 6px 4px 0;padding:4px 10px;cursor:pointer;font:inherit}
 .body a{color:#7fd0ff}
+a.ic{text-decoration:none}
+a.ic:hover,a.ic:focus-visible{text-decoration:underline}
+.body code{color:#7fd0ff;font:inherit}
